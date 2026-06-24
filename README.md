@@ -128,7 +128,11 @@ http://localhost:8501
 
 ## Dataset Note
 
-A public Kaggle resume dataset was used for development and testing. The full dataset is not included in this repository because it is large and may contain resume-like personal information.
+A public Kaggle dataset, **Resume Dataset by Sneh A. Anbhawal**, was used for development and testing.
+
+Dataset link: `https://www.kaggle.com/datasets/snehaanbhawal/resume-dataset`
+
+The full dataset is not included in this repository because it is large and may contain resume-like personal information.
 
 The expected local dataset structure is:
 
