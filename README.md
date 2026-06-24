@@ -1,4 +1,4 @@
-\# Resume Screening AI
+\# GlobalNet_Assessment
 
 
 
@@ -58,47 +58,93 @@ The system supports PDF, DOCX, and TXT resumes. It uses a pretrained Sentence Tr
 
 
 
-\## Project Structure
-
-
+## Project Structure
 
 ```text
-
-resume\_screening\_ai/
-
+GlobalNet_Assessment/
 │
-
 ├── backend/
-
-│   ├── \_\_init\_\_.py
-
+│   ├── __init__.py
 │   ├── main.py          # FastAPI backend
-
 │   ├── parser.py        # PDF/DOCX/TXT text extraction
-
 │   ├── matcher.py       # Embeddings, cosine similarity, keyword matching
-
 │   ├── jobs.py          # Loads predefined job descriptions
-
 │   └── dataset.py       # Kaggle resume dataset loader
-
 │
-
 ├── frontend/
-
 │   └── app.py           # Streamlit frontend
-
 │
-
 ├── data/
-
 │   └── jobs.json        # Predefined job descriptions
-
 │
-
 ├── requirements.txt
-
 ├── README.md
-
+├── test_api.py
 └── .gitignore
+```
+
+## Installation
+
+Clone the repository and install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run the Backend
+
+Start the FastAPI backend:
+
+```bash
+uvicorn backend.main:app --reload
+```
+
+The backend will run at:
+
+```text
+http://127.0.0.1:8000
+```
+
+Available API endpoints:
+
+```text
+GET  /jobs
+POST /match
+```
+
+## Run the Frontend
+
+Open a second terminal and run:
+
+```bash
+streamlit run frontend/app.py
+```
+
+The frontend will run at:
+
+```text
+http://localhost:8501
+```
+
+## Dataset Note
+
+A public Kaggle resume dataset was used for development and testing. The full dataset is not included in this repository because it is large and may contain resume-like personal information.
+
+The expected local dataset structure is:
+
+```text
+dataset/
+└── resume_dataset/
+    ├── data/
+    └── Resume/
+        └── Resume.csv
+```
+
+## Limitations
+
+* Scanned image-based PDFs may not extract text correctly because OCR is not implemented.
+* Match percentage is based on semantic similarity and should be used as a screening aid, not a final hiring decision.
+* Keyword matching is based on a predefined skill list.
+
+
 
