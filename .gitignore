@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.DS_Store
+
+# local test files
+sample_resume.txt
+sample_ai_resume.pdf
+sample_ai_resume.docx
+
+# large dataset
+dataset/

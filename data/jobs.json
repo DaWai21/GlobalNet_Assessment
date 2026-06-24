@@ -1,0 +1,27 @@
+[
+  {
+    "id": "data_scientist",
+    "title": "Data Scientist",
+    "description": "We are looking for a Data Scientist with experience in Python, machine learning, data analysis, statistics, pandas, numpy, scikit-learn, deep learning, model evaluation, SQL, and data visualization."
+  },
+  {
+    "id": "frontend_developer",
+    "title": "Frontend Developer",
+    "description": "We are looking for a Frontend Developer skilled in HTML, CSS, JavaScript, React, responsive design, UI development, REST API integration, and web application development."
+  },
+  {
+    "id": "backend_developer",
+    "title": "Backend Developer",
+    "description": "We are looking for a Backend Developer experienced in Python, FastAPI, databases, REST APIs, authentication, server-side development, Docker, SQL, Git, and scalable backend systems."
+  },
+  {
+    "id": "ai_engineer",
+    "title": "AI Engineer",
+    "description": "We are looking for an AI Engineer with experience in Python, machine learning, deep learning, PyTorch, TensorFlow, computer vision, NLP, embeddings, sentence transformers, model deployment, vector search, and MLOps."
+  },
+  {
+    "id": "embedded_ai_engineer",
+    "title": "Embedded AI Engineer",
+    "description": "We are looking for an Embedded AI Engineer with experience in C, C++, Python, microcontrollers, edge AI, quantization, computer vision, STM32, Raspberry Pi, Jetson, sensors, and real-time systems."
+  }
+]
